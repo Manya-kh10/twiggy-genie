@@ -85,5 +85,5 @@ After a question, the model is told to act on the answer, so it does not ask twi
 
 - **One process, in-memory events.** Live updates and rate limits don't cross instances. Postgres `LISTEN/NOTIFY` would fix the updates.
 - **Search filters in code.** It loads one city, about 500 dishes, and can then say which filter to relax. A much larger catalogue would need the filters in SQL.
-- **Tokens instead of OAuth.** The brief asks for a bearer token per user. Claude's own connector screen expects OAuth, so Claude Desktop needs the `mcp-remote` bridge.
+- **Tokens instead of OAuth.** The brief asks for a bearer token per user. Claude's own connector screen takes a fixed token only for some organizations (request headers are in beta), so Claude Desktop uses the `mcp-remote` bridge. OAuth would remove that step.
 - **Exact limits in the message reader.** It uses patterns for English and Hinglish. A phrase it misses still reaches the model, which can pass the limit itself, and the profile's rules always apply.
