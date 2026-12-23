@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: twiggy-genie
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: DATABASE_URL # A Postgres URL, for example from Neon. Without it, data is lost on each deploy.
+        sync: false
+      - key: LLM_API_KEY
+        sync: false

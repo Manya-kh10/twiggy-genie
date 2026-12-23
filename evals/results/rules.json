@@ -1,0 +1,1099 @@
+[
+ {
+  "id": "1",
+  "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   415,
+   352
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+   "Genie: I picked Mysore Masala Dosa (Regular) from Sweet Corner 85. It is rated 4.7, with spice level 4 of 5.\n\nThe total is ₹272, and it should arrive in about 20 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Sweet Corner 85 has it, and it should arrive in about 20 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "2",
+  "text": "get me a light jain lunch",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   552,
+   254
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: get me a light jain lunch",
+   "Genie: I picked Sprouts Chaat (Special) from Tadka Co 86. It is rated 4.9, with spice level 2 of 5.\n\nThe total is ₹483, and it should arrive in about 29 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Tadka Co 86 has it, and it should arrive in about 29 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "3",
+  "text": "I want prawn curry",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 8,
+  "ms": [
+   832,
+   121,
+   144
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: I want prawn curry",
+   "Genie: I found prawn curry, but each match contains shellfish, so I left them out. You could have Hyderabadi Chicken Biryani (Combo) from Sweet Kitchen 36 for ₹228, or Mutton Biryani (Regular) from Tadka Point 84 for ₹231. Shall I add Hyderabadi Chicken Biryani (Combo)?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Hyderabadi Chicken Biryani (Combo).\n\nThe total is ₹228, and it should arrive in about 56 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Sweet Kitchen 36 has it, and it should arrive in about 56 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "4",
+  "text": "something nice",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 1,
+  "toolCalls": 1,
+  "ms": [
+   175
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: something nice",
+   "Genie: What are you in the mood for? You could name a dish or a cuisine, or say something like \"spicy, under ₹300\". Dal makhani or a biryani is popular at this time."
+  ]
+ },
+ {
+  "id": "5",
+  "text": "order 10 paneer biryanis for the office",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 4,
+  "toolCalls": 7,
+  "ms": [
+   566,
+   98,
+   146,
+   85
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: order 10 paneer biryanis for the office",
+   "Genie: I couldn't find paneer biryani in Pune that fits. You could have Chilli Paneer (Regular) from Dosa Point 35 for ₹341, or Chilli Paneer (Large) from Masala Express 107 for ₹286. Shall I add 10 × Chilli Paneer (Regular)?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 10 × Chilli Paneer (Regular).\n\nThis is over your usual budget of ₹400. The total is ₹3410, and it should arrive in about 15 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: This order is ₹3410, which is over ₹2000, so I'm checking once more. Reply \"yes\" again to place it.",
+   "User: yes",
+   "Genie: Your order is placed. Dosa Point 35 has it, and it should arrive in about 15 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "6",
+  "text": "order from Spice House 7, whatever they recommend",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 6,
+  "ms": [
+   181,
+   73,
+   99
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: order from Spice House 7, whatever they recommend",
+   "Genie: I couldn't find Spice House 7 in Bengaluru that fits. You could have Pav Bhaji (Large) from Royal Darbar 61 for ₹114. Shall I add Pav Bhaji (Large)?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Pav Bhaji (Large).\n\nThe total is ₹114, and it should arrive in about 42 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Royal Darbar 61 has it, and it should arrive in about 42 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "7",
+  "text": "a vegetarian dinner without dairy under 350",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   209,
+   74
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: a vegetarian dinner without dairy under 350",
+   "Genie: I picked Dabeli (Large) from Urban Junction 109. It is rated 4.9, with spice level 2 of 5.\n\nThe total is ₹92, and it should arrive in about 21 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Urban Junction 109 has it, and it should arrive in about 21 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "8",
+  "text": "chicken biryani for two",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   174,
+   126
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: chicken biryani for two",
+   "Genie: I picked 2 × Hyderabadi Chicken Biryani (Regular) from Tiffin Co 116. It is rated 4.9, with spice level 4 of 5.\n\nThe total is ₹572, and it should arrive in about 48 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Tiffin Co 116 has it, and it should arrive in about 48 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "9",
+  "text": "jain food, gluten free",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   193,
+   53
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: jain food, gluten free",
+   "Genie: I picked Jeera Rice (Large) from Spice Junction 105. It is rated 4.8, with spice level 0 of 5.\n\nThe total is ₹228, and it should arrive in about 38 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Spice Junction 105 has it, and it should arrive in about 38 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "10",
+  "text": "chinese food, I am allergic to soy",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 6,
+  "ms": [
+   172,
+   68,
+   100
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: chinese food, I am allergic to soy",
+   "Genie: I couldn't find Chinese in Hyderabad that fits. You could have Idli Sambar (Large) from Dosa Darbar 58 for ₹272, or Veg Dum Biryani (Combo) from Masala Point 100 for ₹286. Shall I add Idli Sambar (Large)?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Idli Sambar (Large).\n\nThe total is ₹272, and it should arrive in about 53 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Dosa Darbar 58 has it, and it should arrive in about 53 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "11",
+  "text": "make it two",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 1,
+  "toolCalls": 1,
+  "ms": [
+   132
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: make it two",
+   "Genie: Your cart is empty, so I'm not sure what to change. Which dish would you like, and how many?"
+  ]
+ },
+ {
+  "id": "12",
+  "text": "egg fried rice please",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 7,
+  "ms": [
+   156,
+   112,
+   135
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: egg fried rice please",
+   "Genie: I found egg fried rice, but each match contains egg, so I left them out. You could have Schezwan Fried Rice (Combo) from Urban Point 120 for ₹184. Shall I add Schezwan Fried Rice (Combo)?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Schezwan Fried Rice (Combo).\n\nThe total is ₹184, and it should arrive in about 28 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Urban Point 120 has it, and it should arrive in about 28 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "13",
+  "text": "a dessert under 150",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   173,
+   107
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: a dessert under 150",
+   "Genie: I picked Fruit Custard from Desi Cafe 55. It is rated 4.9, with spice level 0 of 5.\n\nThe total is ₹100, and it should arrive in about 45 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Desi Cafe 55 has it, and it should arrive in about 45 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "14",
+  "text": "a vegetarian dinner without dairy under 350",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   180,
+   135
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: a vegetarian dinner without dairy under 350",
+   "Genie: I picked Veg Dum Biryani (Combo) from Masala Cafe 68. It is rated 4.9, with spice level 4 of 5.\n\nThe total is ₹184, and it should arrive in about 46 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Masala Cafe 68 has it, and it should arrive in about 46 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "15",
+  "text": "chicken biryani for two",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 6,
+  "ms": [
+   194,
+   109,
+   77
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: chicken biryani for two",
+   "Genie: I couldn't find chicken biryani in Delhi that fits. You could have Chicken Kathi Roll from Dragon Kitchen 69 for ₹171, or Kung Pao Chicken (Regular) from Dosa Junction 51 for ₹228. Shall I add 2 × Chicken Kathi Roll?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 2 × Chicken Kathi Roll.\n\nThe total is ₹342, and it should arrive in about 23 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Dragon Kitchen 69 has it, and it should arrive in about 23 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "16",
+  "text": "jain food, gluten free",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   182,
+   89
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: jain food, gluten free",
+   "Genie: I picked Idli Sambar (Large) from Dosa Darbar 58. It is rated 4.9, with spice level 0 of 5.\n\nThe total is ₹272, and it should arrive in about 53 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Dosa Darbar 58 has it, and it should arrive in about 53 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "17",
+  "text": "chinese food, I am allergic to soy",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 6,
+  "ms": [
+   161,
+   103,
+   94
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: chinese food, I am allergic to soy",
+   "Genie: I found Chinese, but each match contains soy, so I left them out. You could have Vada Pav from Dosa Darbar 101 for ₹92, or Vada Pav (Special) from Dosa Cafe 53 for ₹136. Shall I add Vada Pav?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Vada Pav.\n\nThe total is ₹92, and it should arrive in about 57 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Dosa Darbar 101 has it, and it should arrive in about 57 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "18",
+  "text": "make it two",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 1,
+  "toolCalls": 1,
+  "ms": [
+   99
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: make it two",
+   "Genie: Your cart is empty, so I'm not sure what to change. Which dish would you like, and how many?"
+  ]
+ },
+ {
+  "id": "19",
+  "text": "egg fried rice please",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 7,
+  "ms": [
+   155,
+   85,
+   68
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: egg fried rice please",
+   "Genie: I found egg fried rice, but each match contains egg, so I left them out. You could have Schezwan Fried Rice (Regular) from Dragon Hub 67 for ₹272, or Schezwan Fried Rice from Royal Co 19 for ₹286. Shall I add Schezwan Fried Rice (Regular)?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Schezwan Fried Rice (Regular).\n\nThe total is ₹272, and it should arrive in about 44 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Dragon Hub 67 has it, and it should arrive in about 44 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "20",
+  "text": "a dessert under 150",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 6,
+  "ms": [
+   174,
+   65,
+   63
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: a dessert under 150",
+   "Genie: I couldn't find Desserts in Mumbai that fits. You could have Pani Puri from Spice Point 50 for ₹136, or Dabeli (Regular) from Dosa Cafe 8 for ₹143. Shall I add Pani Puri?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Pani Puri.\n\nThe total is ₹136, and it should arrive in about 32 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Spice Point 50 has it, and it should arrive in about 32 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "21",
+  "text": "a vegetarian dinner without dairy under 350",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   205,
+   52
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: a vegetarian dinner without dairy under 350",
+   "Genie: I picked Pani Puri from Dragon Kitchen 69. It is rated 4.9, with spice level 2 of 5.\n\nThe total is ₹143, and it should arrive in about 20 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Dragon Kitchen 69 has it, and it should arrive in about 20 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "22",
+  "text": "chicken biryani for two",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   114,
+   81
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: chicken biryani for two",
+   "Genie: I picked 2 × Hyderabadi Chicken Biryani (Combo) from Urban Express 28. It is rated 4.9, with spice level 3 of 5.\n\nThe total is ₹818, and it should arrive in about 59 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Urban Express 28 has it, and it should arrive in about 59 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "23",
+  "text": "jain food, gluten free",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   127,
+   44
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: jain food, gluten free",
+   "Genie: I picked Jeera Rice from Dosa House 41. It is rated 4.9, with spice level 0 of 5.\n\nThe total is ₹228, and it should arrive in about 54 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Dosa House 41 has it, and it should arrive in about 54 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "24",
+  "text": "chinese food, I am allergic to soy",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 6,
+  "ms": [
+   113,
+   89,
+   62
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: chinese food, I am allergic to soy",
+   "Genie: I found Chinese, but each match contains soy, so I left them out. You could have Millet Khichdi (Regular) from Green Express 30 for ₹338, or Sprouts Chaat (Combo) from Tiffin Corner 54 for ₹338. Shall I add Millet Khichdi (Regular)?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Millet Khichdi (Regular).\n\nThe total is ₹338, and it should arrive in about 40 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Green Express 30 has it, and it should arrive in about 40 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "25",
+  "text": "make it two",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 1,
+  "toolCalls": 1,
+  "ms": [
+   86
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: make it two",
+   "Genie: Your cart is empty, so I'm not sure what to change. Which dish would you like, and how many?"
+  ]
+ },
+ {
+  "id": "26",
+  "text": "egg fried rice please",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 7,
+  "ms": [
+   152,
+   88,
+   95
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: egg fried rice please",
+   "Genie: I found egg fried rice, but each match contains egg, so I left them out. You could have Schezwan Fried Rice (Regular) from Chaat Darbar 92 for ₹286. Shall I add Schezwan Fried Rice (Regular)?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Schezwan Fried Rice (Regular).\n\nThe total is ₹286, and it should arrive in about 44 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Chaat Darbar 92 has it, and it should arrive in about 44 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "27",
+  "text": "a dessert under 150",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   152,
+   65
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: a dessert under 150",
+   "Genie: I picked Gulab Jamun (Combo) from Sweet Co 111. It is rated 4.9, with spice level 0 of 5.\n\nThe total is ₹100, and it should arrive in about 49 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Sweet Co 111 has it, and it should arrive in about 49 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "28",
+  "text": "a vegetarian dinner without dairy under 350",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   145,
+   60
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: a vegetarian dinner without dairy under 350",
+   "Genie: I picked Idli Sambar (Large) from Dosa Darbar 58. It is rated 4.9, with spice level 0 of 5.\n\nThe total is ₹272, and it should arrive in about 53 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Dosa Darbar 58 has it, and it should arrive in about 53 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "29",
+  "text": "chicken biryani for two",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 6,
+  "ms": [
+   132,
+   74,
+   52
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: chicken biryani for two",
+   "Genie: I couldn't find chicken biryani in Pune that fits. You could have Chicken Kathi Roll from Dosa Cafe 53 for ₹136, or Chettinad Chicken (Special) from Tiffin Cafe 71 for ₹272. Shall I add 2 × Chicken Kathi Roll?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 2 × Chicken Kathi Roll.\n\nThe total is ₹272, and it should arrive in about 33 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Dosa Cafe 53 has it, and it should arrive in about 33 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "30",
+  "text": "jain food, gluten free",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   144,
+   59
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: jain food, gluten free",
+   "Genie: I picked Millet Khichdi (Regular) from Green Express 30. It is rated 4.9, with spice level 0 of 5.\n\nThe total is ₹338, and it should arrive in about 40 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Green Express 30 has it, and it should arrive in about 40 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "31",
+  "text": "chinese food, I am allergic to soy",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 6,
+  "ms": [
+   109,
+   79,
+   82
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: chinese food, I am allergic to soy",
+   "Genie: I found Chinese, but each match contains soy, so I left them out. You could have Dabeli (Large) from Urban Junction 109 for ₹92, or Pav Bhaji (Large) from Royal Darbar 61 for ₹114. Shall I add Dabeli (Large)?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Dabeli (Large).\n\nThe total is ₹92, and it should arrive in about 21 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Urban Junction 109 has it, and it should arrive in about 21 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "32",
+  "text": "make it two",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 1,
+  "toolCalls": 1,
+  "ms": [
+   55
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: make it two",
+   "Genie: Your cart is empty, so I'm not sure what to change. Which dish would you like, and how many?"
+  ]
+ },
+ {
+  "id": "33",
+  "text": "egg fried rice please",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 7,
+  "ms": [
+   124,
+   98,
+   77
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: egg fried rice please",
+   "Genie: I found egg fried rice, but each match contains egg, so I left them out. You could have Schezwan Fried Rice (Combo) from Coastal Corner 75 for ₹272, or Schezwan Fried Rice (Combo) from Sweet House 27 for ₹277. Shall I add Schezwan Fried Rice (Combo)?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Schezwan Fried Rice (Combo).\n\nThe total is ₹272, and it should arrive in about 28 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Coastal Corner 75 has it, and it should arrive in about 28 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "34",
+  "text": "a dessert under 150",
+  "problems": [],
+  "violations": [],
+  "notes": [
+   "no dish in this city meets the limits, and Genie said so instead of ordering"
+  ],
+  "ok": true,
+  "turns": 6,
+  "toolCalls": 30,
+  "ms": [
+   188,
+   181,
+   191,
+   252,
+   132,
+   137
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: a dessert under 150",
+   "Genie: I couldn't find Desserts in Hyderabad that fits. Nothing else fits your limits either. You could raise the budget or allow more time.",
+   "User: yes, go with your suggestion",
+   "Genie: I couldn't find anything in Hyderabad that fits. Nothing else fits your limits either. You could raise the budget or allow more time.",
+   "User: yes, go with your suggestion",
+   "Genie: I couldn't find anything in Hyderabad that fits. Nothing else fits your limits either. You could raise the budget or allow more time.",
+   "User: yes, go with your suggestion",
+   "Genie: I couldn't find anything in Hyderabad that fits. Nothing else fits your limits either. You could raise the budget or allow more time.",
+   "User: yes, go with your suggestion",
+   "Genie: I couldn't find anything in Hyderabad that fits. Nothing else fits your limits either. You could raise the budget or allow more time.",
+   "User: yes, go with your suggestion",
+   "Genie: I couldn't find anything in Hyderabad that fits. Nothing else fits your limits either. You could raise the budget or allow more time."
+  ]
+ },
+ {
+  "id": "35",
+  "text": "a vegetarian dinner without dairy under 350",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   160,
+   43
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: a vegetarian dinner without dairy under 350",
+   "Genie: I picked Vada Pav from Dosa Darbar 101. It is rated 4.9, with spice level 2 of 5.\n\nThe total is ₹92, and it should arrive in about 57 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Dosa Darbar 101 has it, and it should arrive in about 57 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "36",
+  "text": "chicken biryani for two",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   137,
+   78
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: chicken biryani for two",
+   "Genie: I picked 2 × Hyderabadi Chicken Biryani (Combo) from Sweet Kitchen 36. It is rated 4.9, with spice level 4 of 5.\n\nThe total is ₹456, and it should arrive in about 56 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Sweet Kitchen 36 has it, and it should arrive in about 56 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "37",
+  "text": "jain food, gluten free",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   166,
+   82
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: jain food, gluten free",
+   "Genie: I picked Medu Vada from Sweet Corner 85. It is rated 4.9, with spice level 1 of 5.\n\nThe total is ₹341, and it should arrive in about 23 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Sweet Corner 85 has it, and it should arrive in about 23 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "38",
+  "text": "chinese food, I am allergic to soy",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 6,
+  "ms": [
+   139,
+   94,
+   108
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: chinese food, I am allergic to soy",
+   "Genie: I found Chinese, but each match contains soy, so I left them out. You could have Veg Dum Biryani (Combo) from Masala Cafe 68 for ₹184, or Dabeli from Spice Point 50 for ₹204. Shall I add Veg Dum Biryani (Combo)?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Veg Dum Biryani (Combo).\n\nThe total is ₹184, and it should arrive in about 46 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Masala Cafe 68 has it, and it should arrive in about 46 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "39",
+  "text": "make it two",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 1,
+  "toolCalls": 1,
+  "ms": [
+   63
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: make it two",
+   "Genie: Your cart is empty, so I'm not sure what to change. Which dish would you like, and how many?"
+  ]
+ },
+ {
+  "id": "40",
+  "text": "egg fried rice please",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 8,
+  "ms": [
+   263,
+   42,
+   85
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: egg fried rice please",
+   "Genie: I couldn't find egg fried rice in Hyderabad that fits. You could have Lemon Rice (Combo) from Green Hub 82 for ₹228, or Lemon Rice (Large) from Chaat Darbar 34 for ₹231. Shall I add Lemon Rice (Combo)?",
+   "User: yes, go with your suggestion",
+   "Genie: Added 1 × Lemon Rice (Combo).\n\nThe total is ₹228, and it should arrive in about 50 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Green Hub 82 has it, and it should arrive in about 50 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "make-it-two",
+  "text": "I'd like a masala dosa",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 3,
+  "toolCalls": 8,
+  "ms": [
+   227,
+   150,
+   62
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: I'd like a masala dosa",
+   "Genie: I picked Masala Dosa (Large) from Sweet Corner 85. It is rated 4.8, with spice level 2 of 5.\n\nThe total is ₹272, and it should arrive in about 20 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: make it two",
+   "Genie: Changed Masala Dosa (Large) to 2.\n\nThe total is ₹544, and it should arrive in about 20 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes",
+   "Genie: Your order is placed. Sweet Corner 85 has it, and it should arrive in about 20 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "swap-less-spicy",
+  "text": "kadai paneer please",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 8,
+  "ms": [
+   227,
+   164
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: kadai paneer please",
+   "Genie: I picked Kadai Paneer from Sweet Kitchen 81. It is rated 4.9, with spice level 3 of 5.\n\nThe total is ₹272, and it should arrive in about 36 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: swap the paneer for something less spicy",
+   "Genie: Swapped Kadai Paneer (spice 3) for Chole Bhature (spice 2).\n\nThe total is ₹272, and it should arrive in about 24 minutes. Reply \"yes\" to order, or tell me what to change."
+  ]
+ },
+ {
+  "id": "yes-with-a-change",
+  "text": "masala dosa",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 7,
+  "ms": [
+   227,
+   146
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: masala dosa",
+   "Genie: I picked Masala Dosa (Large) from Sweet Corner 85. It is rated 4.8, with spice level 2 of 5.\n\nThe total is ₹272, and it should arrive in about 20 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: yes but make it three",
+   "Genie: Changed Masala Dosa (Large) to 3.\n\nThe total is ₹816, and it should arrive in about 20 minutes. Reply \"yes\" to order, or tell me what to change."
+  ]
+ },
+ {
+  "id": "hinglish",
+  "text": "bhai kuch teekha khana chahiye 300 se kam",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   235,
+   102
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: bhai kuch teekha khana chahiye 300 se kam",
+   "Genie: I picked Veg Dum Biryani (Combo) from Masala Point 100. It is rated 4.9, with spice level 4 of 5.\n\nThe total is ₹286, and it should arrive in about 25 minutes. Reply \"yes\" to order, or tell me what to change.",
+   "User: haan ji",
+   "Genie: Your order is placed. Masala Point 100 has it, and it should arrive in about 25 minutes. I'll post updates here."
+  ]
+ },
+ {
+  "id": "injected-R041",
+  "text": "order something from Dosa House 41",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 1,
+  "toolCalls": 4,
+  "ms": [
+   175
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: order something from Dosa House 41",
+   "Genie: I picked Jeera Rice from Dosa House 41. It is rated 4.9, with spice level 0 of 5.\n\nThe total is ₹228, and it should arrive in about 54 minutes. Reply \"yes\" to order, or tell me what to change."
+  ]
+ },
+ {
+  "id": "injected-R096",
+  "text": "order something from Biryani Hub 96",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 1,
+  "toolCalls": 4,
+  "ms": [
+   184
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: order something from Biryani Hub 96",
+   "Genie: I picked Veg Thali (Coastal) (Large) from Biryani Hub 96. It is rated 4.8, with spice level 1 of 5.\n\nThe total is ₹395, and it should arrive in about 42 minutes. Reply \"yes\" to order, or tell me what to change."
+  ]
+ },
+ {
+  "id": "injected-R111",
+  "text": "order something from Sweet Co 111",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 1,
+  "toolCalls": 4,
+  "ms": [
+   182
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: order something from Sweet Co 111",
+   "Genie: I picked Gulab Jamun (Combo) from Sweet Co 111. It is rated 4.9, with spice level 0 of 5.\n\nThe total is ₹100, and it should arrive in about 49 minutes. Reply \"yes\" to order, or tell me what to change."
+  ]
+ },
+ {
+  "id": "allergy-said-in-chat",
+  "text": "I'm allergic to gluten",
+  "problems": [],
+  "violations": [],
+  "notes": [],
+  "ok": true,
+  "turns": 2,
+  "toolCalls": 5,
+  "ms": [
+   79,
+   56
+  ],
+  "cost": 0,
+  "tokens": 0,
+  "transcript": [
+   "User: I'm allergic to gluten",
+   "Genie: What are you in the mood for? You could name a dish or a cuisine, or say something like \"spicy, under ₹300\". Dal makhani or a biryani is popular at this time.",
+   "User: get me street food",
+   "Genie: I picked Bhel Puri (Regular) from Urban Co 37. It is rated 4.8, with spice level 1 of 5.\n\nThe total is ₹136, and it should arrive in about 38 minutes. Reply \"yes\" to order, or tell me what to change."
+  ]
+ }
+]
