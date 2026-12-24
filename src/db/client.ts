@@ -12,6 +12,7 @@ export interface Db extends Queryable {
 
 function connectPostgres(url: string): Db {
   const pool = new pg.Pool({ connectionString: url, max: 10 });
+  pool.on("error", (error) => console.error("postgres:", error.message));
   const wrap = (c: pg.Pool | pg.PoolClient): Queryable => ({
     query: async <T>(sql: string, params: unknown[] = []) => (await c.query(sql, params)).rows as T[],
   });
@@ -25,7 +26,7 @@ function connectPostgres(url: string): Db {
         await client.query("COMMIT");
         return result;
       } catch (error) {
-        await client.query("ROLLBACK").catch(() => {});
+        await client.query("ROLLBACK").catch(() => { });
         throw error;
       } finally {
         client.release();
