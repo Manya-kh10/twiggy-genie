@@ -18,9 +18,9 @@ export const config = {
   llm: {
     apiKey: process.env.LLM_API_KEY || "",
     baseUrl: (process.env.LLM_BASE_URL || "https://generativelanguage.googleapis.com/v1beta/openai").replace(/\/$/, ""),
-    model: process.env.LLM_MODEL || "gemini-3.8-flash",
-    priceInput: num(process.env.LLM_PRICE_INPUT, 0.75),
-    priceOutput: num(process.env.LLM_PRICE_OUTPUT, 3.75),
+    model: process.env.LLM_MODEL || "gemini-3.5-flash-lite",
+    priceInput: num(process.env.LLM_PRICE_INPUT, 0.3),
+    priceOutput: num(process.env.LLM_PRICE_OUTPUT, 2.5),
     timeoutMs: num(process.env.LLM_TIMEOUT_MS, 30_000),
     maxRpm: num(process.env.LLM_MAX_RPM, 0),
     maxWaitMs: num(process.env.LLM_MAX_WAIT_MS, 8_000),

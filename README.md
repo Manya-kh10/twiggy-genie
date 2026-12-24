@@ -18,7 +18,7 @@ npm run build
 npm start          # http://localhost:3000
 ```
 
-For a real model, copy `.env.example` to `.env` and set `LLM_API_KEY`. The default is Gemini 3.8 Flash, with a key from [Google AI Studio](https://aistudio.google.com/apikey). For Groq or OpenRouter, change `LLM_BASE_URL` and `LLM_MODEL`. Without a key, Genie runs on a rule-based planner that covers common requests.
+For a real model, copy `.env.example` to `.env` and set `LLM_API_KEY`. The default is Gemini 3.5 Flash-Lite, which allows more free requests a day than Flash, with a key from [Google AI Studio](https://aistudio.google.com/apikey). For Groq or OpenRouter, change `LLM_BASE_URL` and `LLM_MODEL`. Without a key, Genie runs on a rule-based planner that covers common requests.
 
 ## Get a test token
 
@@ -84,29 +84,37 @@ A refused call has `isError: true`, and its text is JSON: `{"error": {"code": "A
 ```sh
 npm run eval                         # the model if LLM_API_KEY is set, otherwise the rules
 npm run eval -- --planner=rules
+npm run eval -- --rpm=5              # slower, for a key with a lower limit
+npm run eval -- --fresh              # forget saved answers and start over
 npm run eval -- --only=1,5,6         # prints the transcripts
 npm run eval -- --url=https://YOUR-HOST
 ```
 
 The script runs all 40 sample intents end to end. Each gets a new user, talks to `/api/chat`, and says yes to previews until an order is placed. Previews are judged against the dataset files, not against the server's own answers. It also runs 8 multi-turn scenarios of our own: edits, swaps, Hinglish and restaurants with injected descriptions.
 
-| | Rule-based planner, no model | Gemini 3.8 Flash |
+A model run paces itself and saves each finished task. If the key's quota runs out, run the same command later and it carries on. A task that the rules had to answer is never scored as the model's: it is listed as not run.
+
+| | Gemini 3.5 Flash-Lite | Rule-based planner, no model |
 |---|---|---|
-| Sample intents passed | 40 of 40 | not run yet |
-| Multi-turn scenarios passed | 8 of 8 | not run yet |
-| Constraint violations | 0 | not run yet |
-| Average tool calls per intent | 5.7 | not run yet |
-| Median latency per turn | 113 ms | not run yet |
-| Average cost per intent | $0 | not run yet |
+| Sample intents passed | 40 of 40 | 40 of 40 |
+| Multi-turn scenarios passed | 8 of 8 | 8 of 8 |
+| Constraint violations | 0 | 0 |
+| Average tool calls per intent | 6.2 | 5.7 |
+| Latency per turn, median and p95 | 3.3 s, 11.4 s | 0.1 s, 0.4 s |
+| Average cost per intent | $0.0044 | $0 |
+| Average tokens per intent | 13,876 | 0 |
 
-Read these numbers with care. We wrote the rules while looking at these intents, so 40 of 40 shows that the flow and the guardrails work. It does not show how the rules do on requests they have not seen. Full results are in [`evals/results`](evals/results).
+Run on 24 December 2026. The cost is at Google's paid price of $0.30 per million input tokens and $2.50 per million output tokens. The run itself used a free key. Latency leaves out time spent waiting for the free key's limits. It includes the "yes" turns, which code answers without the model.
 
-**What failed, and what we changed.** The [first run](evals/results/rules-first-run.md) passed 39 of 40 intents and 6 of 8 scenarios.
+Read the pass rates with care. The 40 intents repeat 13 different requests across cities, this is one run, and a model can answer differently next time. We also wrote the rules while looking at these intents. The numbers show that the flow and the guardrails hold. They don't promise the same rate on requests that neither planner has seen. Full results are in [`evals/results`](evals/results).
+
+**What failed, and what we changed.** The [first run](evals/results/rules-first-run.md), on the rule-based planner, passed 39 of 40 intents and 6 of 8 scenarios.
 
 - "Order something from Dosa House 41" failed, because the planner took "dosa" from the restaurant's name as the dish. Now the restaurant's name is taken out before dish words are read.
 - "A dessert under 150" in Hyderabad failed, because the city has no dessert restaurant and no dish at that price. Genie was right to say so, and the check was wrong. The script now looks in the dataset for whether a request can be met, and expects a clear no when it can't.
+- The first Gemini run did not finish. It used Gemini 3.8 Flash with a free key, and ended in timeouts and quota errors. We moved to Flash-Lite, which allows more free requests a day, and made the script pace itself, retry, and save its progress. The first version also marked a task as failed when the provider was down. Now it is listed as not run, because it says nothing about the model.
 
-**What the dataset can't do.** Pune has no biryani restaurant, so "10 paneer biryanis for the office" can't be filled there. Genie says so and offers 10 of another paneer dish, which still goes over ₹2,000 and gets the second question.
+**What the dataset can't do.** Pune has no biryani restaurant, so "10 paneer biryanis for the office" can't be filled there. Genie says so and offers 10 of another dish, which still goes over ₹2,000 and gets the second question.
 
 ## Tests
 
