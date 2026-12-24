@@ -13,7 +13,7 @@ export type AgentEvent =
   | { type: "order"; order: OrderView }
   | { type: "done"; conversation_id: string; stats: TurnStats };
 
-export interface TurnStats { planner: "llm" | "rules" | "code"; fell_back: boolean; tool_calls: number; input_tokens: number; output_tokens: number; cost_usd: number; ms: number }
+export interface TurnStats { planner: "llm" | "rules" | "code"; fell_back: boolean; tool_calls: number; input_tokens: number; output_tokens: number; cost_usd: number; ms: number; waited_ms: number }
 
 export interface Offer { dish_id: string; name: string; quantity: number; replace?: boolean }
 

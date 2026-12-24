@@ -65,7 +65,7 @@ function trim(history: ChatMessage[], keepTurns = 8) {
   return history.slice(starts.at(-keepTurns) ?? 0);
 }
 
-export interface Usage { input: number; output: number }
+export interface Usage { input: number; output: number; waitedMs: number }
 
 export async function planWithLlm(tools: Toolbox, state: ConversationState, user: User, message: string, say: (text: string) => void, usage: Usage) {
   const cart = await tools.call<CartView>("view_cart");
@@ -79,6 +79,7 @@ export async function planWithLlm(tools: Toolbox, state: ConversationState, user
     const reply = await complete([system, ...history], definitions, say);
     usage.input += reply.inputTokens;
     usage.output += reply.outputTokens;
+    usage.waitedMs += reply.waitedMs;
     history.push({ role: "assistant", content: reply.text || null, ...(reply.toolCalls.length ? { tool_calls: reply.toolCalls } : {}) });
     if (!reply.toolCalls.length) break;
     if (reply.text) say("\n\n");

@@ -41,7 +41,7 @@ export async function runTurn({ db, user, token, mcpUrl, message, conversationId
   const started = Date.now();
   const conversation = await loadConversation(db, user, conversationId);
   const { state } = conversation;
-  const usage: Usage = { input: 0, output: 0 };
+  const usage: Usage = { input: 0, output: 0, waitedMs: 0 };
   const stats = { planner: planner ?? (config.llm.apiKey ? "llm" : "rules"), fell_back: false } as Pick<TurnStats, "planner" | "fell_back">;
 
   const shown: Extract<DisplayMessage, { role: "genie" }> = { role: "genie", text: "", tools: [] };
@@ -101,7 +101,7 @@ export async function runTurn({ db, user, token, mcpUrl, message, conversationId
   send({
     type: "done", conversation_id: conversation.id,
     stats: {
-      ...stats, tool_calls: tools.calls, input_tokens: usage.input, output_tokens: usage.output, ms: Date.now() - started,
+      ...stats, tool_calls: tools.calls, input_tokens: usage.input, output_tokens: usage.output, ms: Date.now() - started, waited_ms: usage.waitedMs,
       cost_usd: (usage.input * config.llm.priceInput + usage.output * config.llm.priceOutput) / 1e6,
     },
   });
